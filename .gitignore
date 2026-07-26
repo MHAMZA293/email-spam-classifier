@@ -1,19 +1,107 @@
-# Python cache
+# ==================================================
+# Python
+# ==================================================
+
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Virtual environments
-.venv/
+# Virtual Environments
 venv/
+.venv/
 env/
+ENV/
 
-# IDE settings
+# Python Packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# ==================================================
+# Node.js / React / Vite
+# ==================================================
+
+node_modules/
+frontend/node_modules/
+
+frontend/dist/
+dist/
+
+.vite/
+coverage/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================================================
+# IDEs & Editors
+# ==================================================
+
 .vscode/
 .idea/
 
-# OS files
+# ==================================================
+# Operating System Files
+# ==================================================
+
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Environment variables
-.env
+# ==================================================
+# Temporary Files
+# ==================================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# ==================================================
+# Build Outputs
+# ==================================================
+
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ==================================================
+# Large Datasets
+# ==================================================
+
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Keep empty data directory if needed
+!backend/data/.gitkeep
+
+# ==================================================
+# Machine Learning
+# ==================================================
+
+
+
+
+*.ckpt
+*.weights
